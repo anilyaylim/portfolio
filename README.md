@@ -1,10 +1,18 @@
-# Portfolio — Anıl Yaylım
+# Portfolio · Anıl Yaylım
 
 Salesforce Commerce, B2B/B2C, and digital brand delivery across global clients.
 
 ---
 
-## No7 Software — Full Delivery
+## Key Fusion · Founder
+
+| Project | Type | Links |
+|---------|------|-------|
+| **Key Fusion** | Design and technology studio: brand identity, web and e-commerce, AI, motion, 3D, sound | [Live Site](https://keyfusion.com.tr/en) |
+
+---
+
+## No7 Software · Full Delivery
 
 | Project | Type | Links |
 |---------|------|-------|
@@ -17,7 +25,7 @@ Salesforce Commerce, B2B/B2C, and digital brand delivery across global clients.
 
 ---
 
-## Kofana — Salesforce Partner — Full Delivery
+## Kofana · Salesforce Partner · Full Delivery
 
 | Client | Delivery |
 |--------|----------|
@@ -28,20 +36,20 @@ Salesforce Commerce, B2B/B2C, and digital brand delivery across global clients.
 
 ---
 
-## OSF Digital — Full Delivery
+## OSF Digital · Full Delivery
 
 | Client | Delivery |
 |--------|----------|
 | [KUKA](https://my.kuka.com/) | Salesforce Commerce Cloud |
 | [Advantest](https://www.advantest.com/) | Salesforce B2B Commerce |
-| [J.P.Morgan Payments — B2C](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000JfCkUUAV) | Payments Cartridge for B2C Commerce |
-| [J.P.Morgan Payments — B2B](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DYSxdUAH) | Payments Connector for B2B Commerce & Order Management |
+| [J.P.Morgan Payments · B2C](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000JfCkUUAV) | Payments Cartridge for B2C Commerce |
+| [J.P.Morgan Payments · B2B](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DYSxdUAH) | Payments Connector for B2B Commerce & Order Management |
 | [Rivadis Pro](https://www.rivadispro.com/) | Salesforce Multicloud Program Integration |
 | [TOA Electronics](https://www.toaelectronics.com/) | Salesforce Commerce & Service Cloud |
 
 ---
 
-## Featuremind — Full Delivery
+## Featuremind · Full Delivery
 
 | Client | Delivery |
 |--------|----------|
@@ -52,7 +60,7 @@ Salesforce Commerce, B2B/B2C, and digital brand delivery across global clients.
 
 ---
 
-## Optimum 7 — Full Delivery
+## Optimum 7 · Full Delivery
 
 | Client | Delivery |
 |--------|----------|
@@ -61,7 +69,7 @@ Salesforce Commerce, B2B/B2C, and digital brand delivery across global clients.
 
 ---
 
-## EFT Software — Full Delivery
+## EFT Software · Full Delivery
 
 | Client | Delivery |
 |--------|----------|
